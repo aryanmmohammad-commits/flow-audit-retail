@@ -1,0 +1,2 @@
+# Retail Revenue Integrity engine — single runtime dependency.
+duckdb>=1.0.0
